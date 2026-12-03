@@ -47,7 +47,7 @@ export const projects: Project[] = [
       'Спокойный и чистый дизайн для бренда натуральной косметики с акцентом на продукт.',
     image: '/images/project-ecobeauty.jpg',
     imageAlt: 'Презентация интернет-магазина косметики EcoBeauty',
-    href: '#contact',
+    href: 'https://www.behance.net/gallery/259417047/sajt-internet-magazina',
     featured: true,
   },
 ];
